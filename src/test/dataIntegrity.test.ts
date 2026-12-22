@@ -11,6 +11,8 @@ describe('Data integrity', () => {
     expect(PROFILE.education.institution).toBe('UNIFESP');
     expect(PROFILE.education.expectedGraduation.en).toContain('2028');
     expect(PROFILE.education.expectedGraduation['pt-BR']).toContain('2028');
+    expect(PROFILE.education.certificate.institution).toBe('UNIFESP');
+    expect(PROFILE.interests.currentlyPlaying).toEqual(['The Binding of Isaac', 'Cyberpunk 2077']);
     expect(PROFILE.contact.email).toBe('brenoppprado@gmail.com');
     expect(PROFILE.contact.githubUrl).toBe('https://github.com/brenoprato');
     expect(PROFILE.contact.linkedinUrl).toBe('https://www.linkedin.com/in/breno-porto/');
@@ -18,11 +20,17 @@ describe('Data integrity', () => {
     const allProfileStrings = [
       PROFILE.tagline.en,
       PROFILE.tagline['pt-BR'],
+      PROFILE.education.certificate.title.en,
+      PROFILE.education.certificate.title['pt-BR'],
+      PROFILE.education.certificate.coursework.en,
+      PROFILE.education.certificate.coursework['pt-BR'],
       ...PROFILE.bio.en,
       ...PROFILE.bio['pt-BR'],
       PROFILE.contactNote.en,
       PROFILE.contactNote['pt-BR'],
-      ...PROFILE.interests.flatMap((q) => [q.label.en, q.label['pt-BR'], q.detail.en, q.detail['pt-BR']]),
+      PROFILE.interests.summary.en,
+      PROFILE.interests.summary['pt-BR'],
+      ...PROFILE.interests.currentlyPlaying,
       ...TECHNICAL_PILLARS.flatMap((p) => [p.title.en, p.title['pt-BR'], p.summary.en, p.summary['pt-BR'], p.stackLine]),
     ].join(' ');
 
@@ -30,6 +38,7 @@ describe('Data integrity', () => {
     expect(allProfileStrings).not.toMatch(/\b(2005|may 2005|maio de 2005)\b/i);
     expect(allProfileStrings).not.toMatch(/six sigma/i);
     expect(allProfileStrings).not.toMatch(/\b(internship|internships|estágio)\b/i);
+    expect(allProfileStrings).not.toMatch(/\b(tennis|tênis)\b/i);
     expect(allProfileStrings).not.toMatch(/\b(bonfire|summon sign|sinal de invocação|side quests)\b/i);
     expect(JSON.stringify(DICTIONARIES)).not.toMatch(/\b(bonfire|summon sign|sinal de invocação|side quests)\b/i);
   });

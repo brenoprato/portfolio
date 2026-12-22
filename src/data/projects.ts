@@ -77,12 +77,12 @@ export const PROJECTS: readonly Project[] = [
       en: [
         'Modular 5-stage pipeline (eda, preprocessing, training, evaluation, scoring) over the Remote Work Health Impact Survey 2025 dataset (3,157 records across remote, hybrid, and on-site work).',
         'Benchmark across Linear Regression (baseline: MAE 0.635, RMSE 0.764), Random Forest (MAE 0.665), and XGBoost (MAE 0.640; 5-fold CV MAE 0.596 ± 0.009).',
-        'Feature importance analysis (Work_Arrangement, Age, Hours_Per_Week), subgroup equity checks across gender and work regime, and predict_burnout() returning a normalized 0–1 risk score.',
+        'Feature importance analysis (Work_Arrangement, Age, Hours_Per_Week), subgroup equity checks, predict_burnout() 0–1 scoring interface, and a suite of 111 automated tests preventing pipeline regressions.',
       ],
       'pt-BR': [
         'Pipeline modular em 5 etapas (eda, preprocessing, training, evaluation, scoring) sobre o Remote Work Health Impact Survey 2025 (3.157 registros em regimes remoto, híbrido e presencial).',
         'Benchmark comparativo entre Regressão Linear (baseline: MAE 0,635, RMSE 0,764), Random Forest (MAE 0,665) e XGBoost (MAE 0,640; validação cruzada k=5 com MAE 0,596 ± 0,009).',
-        'Análise de importância de features (Work_Arrangement, Age, Hours_Per_Week), verificação de equidade por gênero/regime e função predict_burnout() retornando score normalizado (0–1).',
+        'Análise de importância de features (Work_Arrangement, Age, Hours_Per_Week), verificação de equidade por subgrupo, função predict_burnout() (0–1) e suíte com 111 testes automatizados prevenindo regressões.',
       ],
     },
     stack: ['Python', 'Pandas', 'Scikit-learn', 'XGBoost', 'Random Forest', 'Linear Regression'],

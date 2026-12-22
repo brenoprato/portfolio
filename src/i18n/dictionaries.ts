@@ -22,6 +22,7 @@ export interface UiDictionary {
     readonly bioSection: string;
     readonly pillarsSection: string;
     readonly interestsSection: string;
+    readonly currentlyPlayingLabel: string;
   };
   readonly projects: {
     readonly sectionHeader: string;
@@ -80,6 +81,7 @@ export const DICTIONARIES: Readonly<Record<Locale, UiDictionary>> = {
       bioSection: '// overview',
       pillarsSection: '// technical pillars',
       interestsSection: '// interests',
+      currentlyPlayingLabel: 'currently playing',
     },
     projects: {
       sectionHeader: '// selected repositories',
@@ -140,6 +142,7 @@ export const DICTIONARIES: Readonly<Record<Locale, UiDictionary>> = {
       bioSection: '// resumo',
       pillarsSection: '// pilares técnicos',
       interestsSection: '// interesses',
+      currentlyPlayingLabel: 'jogando atualmente',
     },
     projects: {
       sectionHeader: '// repositórios em destaque',

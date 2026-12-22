@@ -31,10 +31,15 @@ export interface Project {
   readonly demoUrl?: string;
 }
 
-export interface InterestItem {
-  readonly id: string;
-  readonly label: LocalizedText;
-  readonly detail: LocalizedText;
+export interface DataScienceCertificate {
+  readonly title: LocalizedText;
+  readonly institution: string;
+  readonly coursework: LocalizedText;
+}
+
+export interface PersonalInterests {
+  readonly summary: LocalizedText;
+  readonly currentlyPlaying: readonly string[];
 }
 
 export interface ProfileData {
@@ -46,10 +51,11 @@ export interface ProfileData {
     readonly degree: LocalizedText;
     readonly expectedGraduation: LocalizedText;
     readonly shortBadge: string;
+    readonly certificate: DataScienceCertificate;
   };
   readonly tagline: LocalizedText;
   readonly bio: LocalizedList;
-  readonly interests: readonly InterestItem[];
+  readonly interests: PersonalInterests;
   readonly contactNote: LocalizedText;
   readonly contact: {
     readonly email: string;

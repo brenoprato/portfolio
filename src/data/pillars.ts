@@ -13,7 +13,7 @@ export const TECHNICAL_PILLARS: readonly TechnicalPillar[] = [
       'pt-BR':
         'Pipelines em Python, análise exploratória de dados (EDA), pré-processamento, validação estatística (testes de normalidade, correlação de Spearman, testes de hipóteses, regressão múltipla) e interfaces de scoring.',
     },
-    stackLine: 'Python · Pandas · Linear Regression · Random Forest · XGBoost',
+    stackLine: 'Python · Pandas · Scikit-learn · XGBoost · Statistical Inference',
   },
   {
     id: 'software-systems',
@@ -27,7 +27,7 @@ export const TECHNICAL_PILLARS: readonly TechnicalPillar[] = [
       'pt-BR':
         'Foco em lógica, estruturas de dados, POO, integração via APIs REST, automação com Shell Script em ambiente Linux e qualidade de código com testes automatizados. Base complementar em HTML, CSS e JS/Node.js.',
     },
-    stackLine: 'Python · C · C++ · Rust · Go · Java · Shell · Node.js',
+    stackLine: 'Python · C · C++ · Rust · Go · Java · C# · Linux/Bash',
   },
   {
     id: 'data-versioning',
