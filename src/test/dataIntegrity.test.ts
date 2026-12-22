@@ -22,7 +22,7 @@ describe('Data integrity', () => {
       ...PROFILE.bio['pt-BR'],
       PROFILE.contactNote.en,
       PROFILE.contactNote['pt-BR'],
-      ...PROFILE.sideQuests.flatMap((q) => [q.label.en, q.label['pt-BR'], q.detail.en, q.detail['pt-BR']]),
+      ...PROFILE.interests.flatMap((q) => [q.label.en, q.label['pt-BR'], q.detail.en, q.detail['pt-BR']]),
       ...TECHNICAL_PILLARS.flatMap((p) => [p.title.en, p.title['pt-BR'], p.summary.en, p.summary['pt-BR'], p.stackLine]),
     ].join(' ');
 
@@ -30,6 +30,8 @@ describe('Data integrity', () => {
     expect(allProfileStrings).not.toMatch(/\b(2005|may 2005|maio de 2005)\b/i);
     expect(allProfileStrings).not.toMatch(/six sigma/i);
     expect(allProfileStrings).not.toMatch(/\b(internship|internships|estágio)\b/i);
+    expect(allProfileStrings).not.toMatch(/\b(bonfire|summon sign|sinal de invocação|side quests)\b/i);
+    expect(JSON.stringify(DICTIONARIES)).not.toMatch(/\b(bonfire|summon sign|sinal de invocação|side quests)\b/i);
   });
 
   it('defines all 4 technical pillars with non-empty EN and PT-BR translations', () => {
@@ -43,9 +45,17 @@ describe('Data integrity', () => {
     }
   });
 
-  it('defines the two initial GitHub projects with accurate metadata and bilingual content', () => {
+  it('defines the 7 curated GitHub projects with accurate metadata and bilingual content', () => {
     const ids = PROJECTS.map((project) => project.id);
-    expect(ids).toEqual(['supervised-learning-burnout-study', 'mp3-tui']);
+    expect(ids).toEqual([
+      'mp3-tui',
+      'ml-lol',
+      'supervised-learning-burnout-study',
+      'pib-pc-regressao-multipla',
+      'projetos-POO',
+      'urban-maintenance-db',
+      'working-hours-on-wellbeing',
+    ]);
 
     for (const project of PROJECTS) {
       expect(project.repoUrl).toMatch(/^https:\/\/github\.com\/brenoprato\//);

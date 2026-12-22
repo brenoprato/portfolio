@@ -17,31 +17,29 @@ export const PROFILE: ProfileData = {
     shortBadge: "UNIFESP · CS '28",
   },
   tagline: {
-    en: 'Building reliable software systems, ML pipelines, and AI agent workflows.',
-    'pt-BR':
-      'Construindo sistemas confiáveis, pipelines de ML e fluxos com agentes de IA.',
+    en: 'Software Engineering, Machine Learning, and AI Agent Workflows.',
+    'pt-BR': 'Engenharia de Software, Machine Learning e Fluxos com Agentes de IA.',
   },
   bio: {
     en: [
-      'Computer Science undergraduate at UNIFESP (Dec/2028), into Software Engineering, Machine Learning, and orchestrating AI agents with Spec-Driven Development.',
-      'I like digging into how things work under the hood—pairing algorithms, data structures, and statistics to write reliable, testable, and well-documented code without overcomplicating it.',
+      'Computer Science undergraduate at UNIFESP (expected Dec/2028), focused on Software Engineering, Machine Learning, and Spec-Driven Development with AI agents.',
+      'I work across systems programming, data pipelines, and statistical modeling—prioritizing modular architecture, automated testing, and clear technical documentation.',
     ],
     'pt-BR': [
-      'Estudante de Bacharelado em Ciência da Computação na UNIFESP (Dez/2028), focado em Engenharia de Software, Machine Learning e orquestração de agentes de IA com Spec-Driven Development.',
-      'Gosto de entender como as coisas funcionam por baixo dos panos — juntando algoritmos, estruturas de dados e estatística para escrever código confiável, testável e bem documentado, sem complicar à toa.',
+      'Graduando em Ciência da Computação pela UNIFESP (previsão Dez/2028), com foco em Engenharia de Software, Machine Learning e Spec-Driven Development com agentes de IA.',
+      'Atuo com programação de sistemas, pipelines de dados e modelagem estatística, priorizando arquitetura modular, testes automatizados e documentação técnica clara.',
     ],
   },
-  sideQuests: [
+  interests: [
     {
       id: 'gaming',
       label: {
-        en: 'gaming',
-        'pt-BR': 'videogames',
+        en: 'games',
+        'pt-BR': 'jogos',
       },
       detail: {
-        en: 'Big fan of video games—especially Dark Souls and Elden Ring. Nothing teaches patience and debugging quite like a tough boss fight.',
-        'pt-BR':
-          'Curto bastante jogar videogame — especialmente Dark Souls e Elden Ring. Nada ensina paciência e debugging melhor do que um boss difícil.',
+        en: 'Video games, especially FromSoftware titles (Dark Souls, Elden Ring).',
+        'pt-BR': 'Videogames, especialmente títulos da FromSoftware (Dark Souls, Elden Ring).',
       },
     },
     {
@@ -51,16 +49,14 @@ export const PROFILE: ProfileData = {
         'pt-BR': 'esportes',
       },
       detail: {
-        en: 'I play tennis to step away from the screen, clear my head, and keep the momentum going off the keyboard.',
-        'pt-BR':
-          'Pratico tênis para sair um pouco da frente da tela, espairecer a mente e manter o ritmo fora do teclado.',
+        en: 'Regular tennis practice.',
+        'pt-BR': 'Prática regular de tênis.',
       },
     },
   ],
   contactNote: {
-    en: 'Always up for talking about software engineering, machine learning, AI agents, or trading Elden Ring builds. Feel free to reach out anytime.',
-    'pt-BR':
-      'Sempre aberto para trocar ideia sobre engenharia de software, machine learning, agentes de IA ou builds de Elden Ring. Fique à vontade para mandar uma mensagem.',
+    en: 'Direct channels for technical discussions and collaborations.',
+    'pt-BR': 'Canais diretos para conversas técnicas e colaborações.',
   },
   contact: {
     email: 'brenoppprado@gmail.com',

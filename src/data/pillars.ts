@@ -37,9 +37,9 @@ export const TECHNICAL_PILLARS: readonly TechnicalPillar[] = [
       'pt-BR': 'Dados & Versionamento',
     },
     summary: {
-      en: 'Relational database querying and modeling, disciplined version control workflows, introductory containerization, and clear technical documentation.',
+      en: 'Relational database modeling and SQL querying, Git/GitHub workflows, introductory containerization with Docker, and technical documentation.',
       'pt-BR':
-        'Consultas e modelagem em bancos de dados relacionais, versionamento disciplinado com Git/GitHub, Docker (introdutório) e documentação técnica.',
+        'Modelagem e consultas em bancos de dados relacionais, fluxos de versionamento com Git/GitHub, Docker (introdutório) e documentação técnica.',
     },
     stackLine: 'SQL · MySQL · Git · GitHub · Docker (intro)',
   },
@@ -51,9 +51,9 @@ export const TECHNICAL_PILLARS: readonly TechnicalPillar[] = [
       'pt-BR': 'Agentes de IA & Spec-Driven Dev',
     },
     summary: {
-      en: 'Hands-on orchestration of AI agents and subagents paired with Spec-Driven Development for structured architecture, diagnostics, automation, and high-velocity software delivery.',
+      en: 'AI agent and subagent orchestration paired with Spec-Driven Development for system specification, implementation, diagnostics, and test automation.',
       'pt-BR':
-        'Orquestração prática de agentes e subagentes de IA aliada a Spec-Driven Development para arquitetura estruturada, diagnóstico, automação e entrega confiável de software.',
+        'Orquestração de agentes e subagentes de IA aliada a Spec-Driven Development para especificação, implementação, diagnóstico e automação de testes.',
     },
     stackLine: 'Claude Code · OpenCode · Multi-Agent Orchestration · Spec-Driven Dev',
   },

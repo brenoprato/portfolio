@@ -35,7 +35,7 @@ Navigation is 100% visual and clickable, with optional keyboard shortcuts (`1`, 
     │   ├── types.ts           # Strict TypeScript models
     │   ├── profile.ts         # Identity, education, bio, side quests, links
     │   ├── pillars.ts         # 4 technical pillars
-    │   └── projects.ts        # Typed project list (burnout-study, mp3-tui)
+    │   └── projects.ts        # Typed project list (7 curated repositories)
     ├── i18n/
     │   ├── dictionaries.ts    # EN and PT-BR UI strings & ARIA labels
     │   └── I18nContext.tsx    # Locale state + localStorage persistence

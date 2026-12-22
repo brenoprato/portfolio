@@ -1,4 +1,3 @@
-import { Flame } from 'lucide-react';
 import { TECHNICAL_PILLARS } from '../data/pillars';
 import { PROFILE } from '../data/profile';
 import { useI18n } from '../i18n/I18nContext';
@@ -19,13 +18,11 @@ export function AboutTab() {
           </p>
         </div>
 
-        <p className="border-l-2 border-[var(--accent-highlight)] pl-3 py-0.5 text-xs sm:text-sm text-[var(--text-primary)] leading-relaxed flex items-start gap-2">
-          <Flame
-            size={14}
-            aria-hidden="true"
-            className="text-[var(--accent-highlight)] shrink-0 mt-0.5"
-          />
-          <span>{PROFILE.tagline[locale]}</span>
+        <p className="border-l-2 border-[var(--accent-primary)] pl-3 py-0.5 text-xs sm:text-sm text-[var(--text-primary)] leading-relaxed">
+          <span aria-hidden="true" className="text-[var(--accent-primary)] mr-1.5">
+            &gt;
+          </span>
+          {PROFILE.tagline[locale]}
         </p>
       </div>
 
@@ -69,21 +66,21 @@ export function AboutTab() {
         </div>
       </section>
 
-      <section aria-label={t.about.sideQuestsSection} className="space-y-3">
+      <section aria-label={t.about.interestsSection} className="space-y-3">
         <h3 className="text-xs uppercase tracking-wider text-[var(--text-subtle)]">
-          {t.about.sideQuestsSection}
+          {t.about.interestsSection}
         </h3>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          {PROFILE.sideQuests.map((quest) => (
+          {PROFILE.interests.map((item) => (
             <article
-              key={quest.id}
+              key={item.id}
               className="rounded-lg border border-[var(--border)] bg-[var(--surface-subtle)]/70 p-3.5 space-y-1.5"
             >
               <p className="text-[11px] uppercase tracking-wider text-[var(--accent-primary)]">
-                {quest.label[locale]}
+                {item.label[locale]}
               </p>
               <p className="text-xs text-[var(--text-secondary)] leading-relaxed">
-                {quest.detail[locale]}
+                {item.detail[locale]}
               </p>
             </article>
           ))}

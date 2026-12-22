@@ -20,7 +20,7 @@ describe('Internationalization (EN / PT-BR)', () => {
     expect(document.title).toContain('Software Engineering & ML');
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent("hello!, i'm breno!");
     expect(screen.getByRole('tab', { name: /about/i })).toBeInTheDocument();
-    expect(screen.getByText('bonfire lit')).toBeInTheDocument();
+    expect(screen.getByText('software engineering · ml')).toBeInTheDocument();
 
     const enButton = screen.getByRole('button', { name: /switch language to english/i });
     const ptButton = screen.getByRole('button', { name: /switch language to portuguese/i });
@@ -36,7 +36,7 @@ describe('Internationalization (EN / PT-BR)', () => {
     expect(screen.getByRole('tab', { name: /sobre/i })).toBeInTheDocument();
     expect(screen.getByRole('tab', { name: /projetos/i })).toBeInTheDocument();
     expect(screen.getByRole('tab', { name: /contato/i })).toBeInTheDocument();
-    expect(screen.getByText('fogueira acesa')).toBeInTheDocument();
+    expect(screen.getByText('engenharia de software · ml')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: /mudar idioma para português/i })).toHaveAttribute(
       'aria-pressed',
       'true',

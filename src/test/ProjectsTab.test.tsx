@@ -20,10 +20,11 @@ describe('ProjectsTab', () => {
     mockMatchMedia(true);
   });
 
-  it('renders both GitHub projects collapsed by default and toggles accordion via click and keyboard', async () => {
+  it('renders all 7 curated GitHub projects collapsed by default and toggles accordion via click and keyboard', async () => {
     const user = userEvent.setup();
     renderProjects();
 
+    expect(screen.getAllByRole('button')).toHaveLength(7);
     const burnoutButton = screen.getByRole('button', {
       name: /supervised-learning-burnout-study/i,
     });
@@ -64,7 +65,7 @@ describe('ProjectsTab', () => {
     ];
     renderProjects(withDemo);
 
-    await user.click(screen.getByRole('button', { name: /supervised-learning-burnout-study/i }));
+    await user.click(screen.getByRole('button', { name: new RegExp(PROJECTS[0].name, 'i') }));
     const demoLink = screen.getByRole('link', { name: /live demo/i });
     expect(demoLink).toHaveAttribute('href', 'https://example.com/demo');
     expect(demoLink).toHaveAttribute('target', '_blank');

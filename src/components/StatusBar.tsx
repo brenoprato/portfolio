@@ -1,4 +1,3 @@
-import { Flame } from 'lucide-react';
 import { PROFILE } from '../data/profile';
 import { useI18n } from '../i18n/I18nContext';
 
@@ -11,12 +10,11 @@ export function StatusBar() {
 
       <div className="flex items-center gap-3 sm:gap-4">
         <span className="inline-flex items-center gap-1.5">
-          <Flame
-            size={12}
+          <span
             aria-hidden="true"
-            className="text-[var(--accent-highlight)] shrink-0"
+            className="h-1.5 w-1.5 rounded-full bg-[var(--accent-primary)] shrink-0"
           />
-          <span>{t.status.bonfireLit}</span>
+          <span>{t.status.focusBadge}</span>
         </span>
         <span
           title={t.status.shortcutsTitle}

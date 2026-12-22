@@ -31,7 +31,7 @@ export interface Project {
   readonly demoUrl?: string;
 }
 
-export interface SideQuest {
+export interface InterestItem {
   readonly id: string;
   readonly label: LocalizedText;
   readonly detail: LocalizedText;
@@ -49,7 +49,7 @@ export interface ProfileData {
   };
   readonly tagline: LocalizedText;
   readonly bio: LocalizedList;
-  readonly sideQuests: readonly SideQuest[];
+  readonly interests: readonly InterestItem[];
   readonly contactNote: LocalizedText;
   readonly contact: {
     readonly email: string;

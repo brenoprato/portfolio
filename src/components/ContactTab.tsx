@@ -1,4 +1,4 @@
-import { ArrowUpRight, Check, Copy, Flame, Mail } from 'lucide-react';
+import { ArrowUpRight, Check, Copy, Mail } from 'lucide-react';
 import { PROFILE } from '../data/profile';
 import { useClipboard } from '../hooks/useClipboard';
 import { useI18n } from '../i18n/I18nContext';
@@ -19,15 +19,9 @@ export function ContactTab() {
 
   return (
     <div className="space-y-6">
-      <section className="rounded-lg border border-[var(--border)] bg-[var(--surface-subtle)] p-4 space-y-1.5">
-        <p className="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-wider text-[var(--accent-highlight)]">
-          <Flame size={12} aria-hidden="true" />
-          <span>{t.contact.summonTitle}</span>
-        </p>
-        <p className="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
-          {PROFILE.contactNote[locale]}
-        </p>
-      </section>
+      <p className="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
+        {PROFILE.contactNote[locale]}
+      </p>
 
       <section aria-label={t.contact.sectionHeader} className="space-y-3">
         <h2 className="text-xs uppercase tracking-wider text-[var(--text-subtle)]">

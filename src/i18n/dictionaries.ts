@@ -21,7 +21,7 @@ export interface UiDictionary {
     readonly educationLabel: string;
     readonly bioSection: string;
     readonly pillarsSection: string;
-    readonly sideQuestsSection: string;
+    readonly interestsSection: string;
   };
   readonly projects: {
     readonly sectionHeader: string;
@@ -36,7 +36,6 @@ export interface UiDictionary {
   };
   readonly contact: {
     readonly sectionHeader: string;
-    readonly summonTitle: string;
     readonly emailLabel: string;
     readonly githubLabel: string;
     readonly linkedinLabel: string;
@@ -48,7 +47,7 @@ export interface UiDictionary {
     readonly openExternalSuffix: string;
   };
   readonly status: {
-    readonly bonfireLit: string;
+    readonly focusBadge: string;
     readonly shortcutsHint: string;
     readonly shortcutsTitle: string;
   };
@@ -80,7 +79,7 @@ export const DICTIONARIES: Readonly<Record<Locale, UiDictionary>> = {
       educationLabel: 'education',
       bioSection: '// overview',
       pillarsSection: '// technical pillars',
-      sideQuestsSection: '// side quests',
+      interestsSection: '// interests',
     },
     projects: {
       sectionHeader: '// selected repositories',
@@ -99,7 +98,6 @@ export const DICTIONARIES: Readonly<Record<Locale, UiDictionary>> = {
     },
     contact: {
       sectionHeader: '// direct channels',
-      summonTitle: 'summon sign',
       emailLabel: 'email',
       githubLabel: 'github',
       linkedinLabel: 'linkedin',
@@ -111,7 +109,7 @@ export const DICTIONARIES: Readonly<Record<Locale, UiDictionary>> = {
       openExternalSuffix: '(opens in new tab)',
     },
     status: {
-      bonfireLit: 'bonfire lit',
+      focusBadge: 'software engineering · ml',
       shortcutsHint: '[1-3]',
       shortcutsTitle: 'Keyboard shortcuts: 1, 2, 3 or arrow keys',
     },
@@ -141,7 +139,7 @@ export const DICTIONARIES: Readonly<Record<Locale, UiDictionary>> = {
       educationLabel: 'formação',
       bioSection: '// resumo',
       pillarsSection: '// pilares técnicos',
-      sideQuestsSection: '// side quests',
+      interestsSection: '// interesses',
     },
     projects: {
       sectionHeader: '// repositórios em destaque',
@@ -160,7 +158,6 @@ export const DICTIONARIES: Readonly<Record<Locale, UiDictionary>> = {
     },
     contact: {
       sectionHeader: '// canais diretos',
-      summonTitle: 'sinal de invocação',
       emailLabel: 'e-mail',
       githubLabel: 'github',
       linkedinLabel: 'linkedin',
@@ -172,7 +169,7 @@ export const DICTIONARIES: Readonly<Record<Locale, UiDictionary>> = {
       openExternalSuffix: '(abre em nova aba)',
     },
     status: {
-      bonfireLit: 'fogueira acesa',
+      focusBadge: 'engenharia de software · ml',
       shortcutsHint: '[1-3]',
       shortcutsTitle: 'Atalhos de teclado: 1, 2, 3 ou setas',
     },

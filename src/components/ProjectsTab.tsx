@@ -27,9 +27,16 @@ export function ProjectsTab({ projects = PROJECTS, reducedMotion }: ProjectsTabP
 
   return (
     <div className="space-y-4">
-      <h2 className="text-xs uppercase tracking-wider text-[var(--text-subtle)]">
-        {t.projects.sectionHeader}
-      </h2>
+      <div className="flex items-center justify-between gap-2">
+        <h2 className="text-xs uppercase tracking-wider text-[var(--text-subtle)]">
+          {t.projects.sectionHeader}
+        </h2>
+        {projects.length > 0 && (
+          <span className="text-[11px] text-[var(--text-muted)]">
+            [{String(projects.length).padStart(2, '0')}]
+          </span>
+        )}
+      </div>
 
       {projects.length === 0 ? (
         <div className="rounded-lg border border-dashed border-[var(--border)] bg-[var(--surface-subtle)] p-6 text-center text-xs sm:text-sm text-[var(--text-muted)]">
